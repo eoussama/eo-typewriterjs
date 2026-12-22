@@ -4,7 +4,7 @@
 
 Please do **not** report security vulnerabilities through public GitHub Issues.
 
-Instead, send a detailed report directly to [oussama.essamadi@gmail.com](mailto:oussama.essamadi@gmail.com).
+Instead, send a detailed report directly to [hi@ouss.es](https://to.ouss.es/mail).
 
 Include as much of the following information as possible:
 
